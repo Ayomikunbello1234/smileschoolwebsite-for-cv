@@ -1,0 +1,327 @@
+@import url('https://fonts.googleapis.com/css2?family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Anton&family=Archivo+Black&family=Bebas+Neue&family=Concert+One&family=Courgette&family=Crimson+Pro:ital,wght@0,200..900;1,200..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Serif+Text:ital@0;1&family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Edu+SA+Hand&family=Fugaz+One&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lilita+One&family=Lobster&family=Luckiest+Guy&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oleo+Script:wght@400;700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Pacifico&family=Permanent+Marker&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poetsen+One&family=Poiret+One&family=Red+Rose:wght@300..700&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Dirt&family=Satisfy&family=Single+Day&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Staatliches&family=Titan+One&display=swap');
+
+*{
+    text-decoration: none;
+    
+}
+body{
+    margin: 0;
+   }
+
+.navigation {
+   padding: 2em 5em; 
+   color: white;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+}
+nav li{
+    display: inline-block;
+    margin: 0 1em;
+    list-style: none;
+    font-size: 1rem;
+    font-family:"Source Sans 3", sans-serif;
+ 
+}
+nav a{
+    color: white;
+}
+.hero{
+     background-image: url(images/Copy\ of\ Object.png);
+    background-repeat: no-repeat;
+    background-size:100% 1000px ;
+    
+    
+
+}
+
+.section1{
+    text-align: center;
+    font-family:"Source Sans 3", sans-serif  ;
+}
+.section1 ul{
+    display: flex;
+    justify-content: center;
+    
+}
+section li{
+   list-style: none;
+  margin: 0 2em;
+  color: white;
+  padding-bottom: 0em;
+  text-align: center;
+  margin-bottom: 1em;
+  margin-top: 0;
+}
+
+
+#n1{
+    font-size: 6em;
+    color: white;
+    margin: 0;
+    text-align: center;
+    padding-top: 1em;
+    font-family: "Source Sans 3", sans-serif ;
+}
+#reg-btn{
+    box-shadow: 1px 1px  30px rgb(0, 0, 0);
+    border: none;
+    background-color:#C271FF ;
+    border-radius: 20px;
+    width: 15%;
+    color: white;
+    font-family:"Source Sans 3", sans-serif ;
+    font-size:0.9em;
+    height: 3em;
+   
+}
+#note2{
+    color: white;
+    font-family:"Source Sans 3", sans-serif;
+    font-weight: 300;
+    text-align: center;
+    padding-top:3.5em ;
+    padding-left: 2em;
+    font-size: 1.8rem;
+}
+#learn{
+    color: #C271FF;
+    font-weight: 700;
+    font-size: 1.2em;
+}
+.profiles{
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   text-align: center;
+   color: white;
+   font-family: "Source Sans 3", sans-serif;
+   gap: 100px;
+   margin-top: 5em;
+}
+.pf1{
+    border-radius: 10000px;
+}
+
+.testi{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-top: 5em;
+    padding-bottom: 3em;
+    color: white;
+    font-family: "Source Sans 3", sans-serif ;
+    font-size: 1.1rem;
+    gap: 40px;
+    font-weight: 300;
+}
+
+.section2{
+    background-color: #C271FF;
+}
+
+.section3{
+    background-color: white;
+}
+#note3{
+    text-align: center;
+    padding: 1em;
+    font-weight: 350;
+    font-family: "Source Sans 3", sans-serif ;
+}
+#popular{
+    color: #C271FF;
+}
+.tutorials{
+    padding-left: 5em;
+    gap: 50px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.tt{
+    font-family:"Source Sans 3", sans-serif ;
+    position: relative;
+    
+}
+#preview{
+    width: 100%;
+    height: 40%;
+}
+#play{
+    z-index: 2;
+   width: 24%;
+   left: 90px;
+   top: 40px;
+   position: absolute;
+}
+.rating{
+    display: flex;
+    gap: 15px;
+}
+#hh{
+    margin-top: 1em;
+    margin-bottom: 0em;
+}
+.rating img{
+    width: 20%;
+    margin-top: em;
+}
+.tt p{
+    font-weight: 350;
+
+}
+.tt h3{
+    margin-top: 0;
+}
+#phillip{
+    font-weight: 500;
+    color:#C271FF;
+}
+.section4{
+    background-color: #071629;
+    font-family:"Source Sans 3", sans-serif ;
+    color: white;
+    font-weight: 300;
+    padding-bottom: 0em;
+    text-align: center;
+ 
+}
+.membership{
+    display: flex;
+    flex-wrap: wrap;
+    gap:62px;
+    padding-top: 2.5em;
+    padding-left: 12em;
+    padding-bottom: 5em;
+}
+.member{
+    text-align: center;
+}
+#note4{
+    padding-top: 3em;
+    font-weight: 300;
+    text-align: center;
+}
+#free{
+    font-weight: 400;
+    color: #C271FF;
+}
+
+#mem-btn{
+    box-shadow: 1px 1px  30px rgb(0, 0, 0);
+    border: none;
+    background-color:#C271FF ;
+    border-radius: 20px;
+    width: 15%;
+    color: white;
+    font-family:"Source Sans 3", sans-serif ;
+    font-size:0.9em;
+    height: 3em;
+    margin-bottom: 3em;
+    cursor: pointer;
+    
+}
+
+.faq{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 170px;
+    padding-left: 12em;
+    padding-top: 0em;
+    font-family:"Source Sans 3", sans-serif  ;
+}
+
+#note5{
+  font-size: 3em;
+  font-family:"Source Sans 3", sans-serif ;
+  font-weight: 350;
+  padding-bottom: 0em;
+  text-align: center;    
+}
+
+.section5 p{
+    font-weight: 300;
+}
+
+.section6{
+    background-color: #071629;
+    font-family: "Source Sans 3", sans-serif;
+    font-weight: 300;
+    flex-wrap: wrap;
+    margin-bottom: 1em;
+ }
+.footer{
+       display:flex;
+       
+    padding-top: 7em;
+    padding-left: 12em;
+    padding-bottom: em;
+    gap: 700px;
+   
+}
+.logo{
+   
+    padding-bottom: 2em;
+    padding-right: 2em;
+    padding-top: 0;
+}
+.socials{
+    width: 20%;
+
+    
+
+}
+.section6 p{
+    color: white;
+    text-align: center;
+    padding-bottom: 3em;
+}
+
+@media (min-width:100px) and ( max-width: 1000px) {
+    .profiles {
+       
+        color: black;
+        margin-top: 5em;
+    }
+   .hero{
+    background-size: 100% 500px ;
+   } 
+   #note2{
+    color: black;
+    margin-top: 4em;
+   }
+   #n1{
+    font-size: 5em;
+    margin-top: 0;
+   }
+    .faq{
+        gap: 60px;
+        padding-left: 3em;
+    }
+    .footer{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+   .membership{
+    text-align: center;
+    padding-left: 10em;
+   }
+   #note4{
+    padding-left: 0.5em;
+    
+   }
+   #mem-btn {
+    width: 28%;
+   }
+   #reg-btn{
+    width: 28%;
+   }
+   .navigation{
+    
+    padding: 1.2em 2em;
+   }
+   #n1{
+    font-size: 4.3em;
+   }
+}
